@@ -116,7 +116,7 @@ export default function Crop2026() {
         },
         "description": "Cultural Resilience, One Planet Conference 2026 - A global gathering of Indigenous leaders, policymakers, academics, and changemakers in Sydney, Australia.",
         "url": "https://kwetuconnect.org/crop2026",
-        "image": "https://res.cloudinary.com/dzppzxpad/image/upload/w_1200,q_auto,f_auto/v1780502472/Artboard_3_copy_2_2x_nxsxcz.png"
+        "image": "/media/photos/artboard-3-copy-2-2x-nxsxcz.webp"
       })}</script>
 
       <Navbar />
@@ -434,29 +434,13 @@ export default function Crop2026() {
             <p className="text-base text-gray-600 max-w-3xl mx-auto">{copy.collaborativePartners.text}</p>
           </div>
 
-          {/*
-            ============================================================
-            PARTNER LOGO RENDERING — HOW TO UPDATE
-            ============================================================
-            The images below use auto-generated search images.
-            When you add real logos to the 'partners' array above
-            (see the comment block above the partners array for steps),
-            replace the <img> src below with:
-                src={partner.logo}
-            Make sure each partner object has a 'logo' property.
-            ============================================================
-          */}
+          {/* Names only: show a logo here once the partner has sent its own file. */}
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 mb-8">
             {partners.map(({ name, url, seq }) => (
               <a key={seq} href={url} target="_blank" rel="noopener noreferrer"
                 className="group bg-white rounded-xl p-4 border border-gray-200 hover:border-[#D4AF37] hover:shadow-xl transition-all duration-300 flex items-center justify-center cursor-pointer hover:-translate-y-2"
                 title={name}>
-                <img
-                  alt={name}
-                  className="w-full h-12 object-contain transition-all duration-300"
-                  loading="lazy"
-                  src={`https://readdy.ai/api/search-image?query=$%7BencodeURIComponent%28name%20%20%20%20official%20logo%20high%20resolution%20colorful%29%7D&width=200&height=100&seq=${seq}&orientation=landscape`}
-                />
+                <span className="text-center text-sm font-semibold leading-snug text-[#0A2540]">{name}</span>
               </a>
             ))}
           </div>

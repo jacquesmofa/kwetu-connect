@@ -5,8 +5,8 @@ import CustomCursor from './components/base/CustomCursor';
 import SeoSync from './components/feature/SeoSync';
 import './i18n';
 
-const KWETU_FAVICON = 'https://res.cloudinary.com/dhjajm7ru/image/upload/v1780004656/Kwetu_connect_Logo_-_best_size_for_favicon_ilrvqn.jpg';
-const CROP_FAVICON = 'https://res.cloudinary.com/dzppzxpad/image/upload/q_auto/f_auto/v1780502472/Artboard_3_copy_2_2x_nxsxcz.png';
+const KWETU_FAVICON = '/media/photos/kwetu-connect-logo-best-size-for-favicon-ilrvqn.webp';
+const CROP_FAVICON = '/media/photos/artboard-3-copy-2-2x-nxsxcz.webp';
 
 function FaviconUpdater() {
   const location = useLocation();

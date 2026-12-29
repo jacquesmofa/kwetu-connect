@@ -67,7 +67,7 @@
     }
   ],
   "heroSection": {
-    "image": "https://readdy.ai/api/search-image?query=diverse%20professional%20team%20collaboration%20modern%20office%20setting%20multicultural%20business%20meeting%20strategic%20planning%20warm%20natural%20lighting%20simple%20clean%20background&width=1920&height=1080&seq=abouthero&orientation=landscape",
+    "image": "/media/photos/diverse-professional-team-collaboration-mode-6d81.webp",
     "imageAlt": "About KWETU CONNECT",
     "title": "BRIDGING COMMUNITIES,",
     "title2": "MARKETS & INSTITUTIONS",
@@ -96,7 +96,7 @@
     "text2": "Read the full profile"
   },
   "backgroundImageWithOverlay": {
-    "image": "https://readdy.ai/api/search-image?query=grassroots%20community%20development%20Global%20South%20village%20collaborative%20sustainable%20development%20projects%20warm%20natural%20lighting%20beautiful%20landscape%20simple%20clean%20background&width=1920&height=1080&seq=sisterbg&orientation=landscape",
+    "image": "/media/photos/grassroots-community-development-global-sout-9f07.webp",
     "imageAlt": "Sister Organization Background",
     "heading": "Our Track Record",
     "text": "Measurable impact across communities and partnerships"

@@ -200,7 +200,7 @@
     }
   ],
   "hero": {
-    "image": "https://readdy.ai/api/search-image?query=professional%20conference%20schedule%20planning%20modern%20event%20agenda%20elegant%20design%20cultural%20sustainability%20theme%20simple%20background&width=1920&height=700&seq=cropproghero&orientation=landscape",
+    "image": "/media/photos/professional-conference-schedule-planning-mo-5645.webp",
     "imageAlt": "Programme Overview",
     "label": "Conference Schedule",
     "title": "Programme Overview",
@@ -216,12 +216,12 @@
     "text": "View, zoom, and download the complete CROP Conference 2026 programme. Use the viewer controls below to navigate through the document."
   },
   "downloadAndZoomControls": {
-    "url": "https://res.cloudinary.com/dhjajm7ru/image/upload/v1780598012/CROP2026_Conference_Program_ti8rs3.pdf",
+    "url": "/media/docs/CROP2026-Conference-Program.pdf",
     "link": "Download PDF",
     "label": "Use browser controls (Ctrl + / Ctrl -) to zoom in and out of the document"
   },
   "pdfViewerIframe": {
-    "embedUrl": "https://docs.google.com/viewer?url=https://res.cloudinary.com/dhjajm7ru/image/upload/v1780598012/CROP2026_Conference_Program_ti8rs3.pdf&embedded=true",
+    "embedUrl": "https://docs.google.com/viewer?url=https://kwetuconnect.org/media/docs/CROP2026-Conference-Program.pdf&embedded=true",
     "title": "CROP Conference 2026 Programme PDF"
   },
   "s3DaySchedule": {

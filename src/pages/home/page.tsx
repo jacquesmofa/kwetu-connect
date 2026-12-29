@@ -814,24 +814,7 @@ const HomePage = () => {
             <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">{copy.partnersSection.text}</p>
           </div>
 
-          {/*
-            ============================================================
-            PARTNER LOGOS — HOW TO UPDATE (EASY INSTRUCTIONS)
-            ============================================================
-            Step 1: Upload the partner logo to Cloudinary (drag & drop).
-            Step 2: Copy the Cloudinary URL.
-            Step 3: Replace the entry below with:
-              {
-                name: 'Partner Name',
-                url: 'https://www.partner-website.com',
-                logo: 'https://res.cloudinary.com/.../partner-logo.png',
-                seq: 'partner-unique-id'
-              }
-            Step 4: In the rendering grid below, change the <img> src to:
-                src={partner.logo}
-            Make sure each partner object has a 'logo' property.
-            ============================================================
-          */}
+          {/* A partner's own logo shows when one is added in the editor; until then, its name. */}
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 sm:gap-8">
             {copy.partners.map((partner, index) => (
               <a
@@ -841,12 +824,16 @@ const HomePage = () => {
                 rel="noopener noreferrer"
                 className="group bg-white p-6 rounded-xl shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 flex items-center justify-center cursor-pointer"
               >
-                <img
-                  src={partner.logo}
-                  alt={partner.name}
-                  className="w-full h-24 object-contain group-hover:scale-110 transition-all duration-300"
-                  title={partner.name}
-                />
+                {partner.logo ? (
+                  <img
+                    src={partner.logo}
+                    alt={partner.name}
+                    className="w-full h-24 object-contain group-hover:scale-110 transition-all duration-300"
+                    title={partner.name}
+                  />
+                ) : (
+                  <span className="flex min-h-24 items-center text-center text-base font-semibold leading-snug text-primary">{partner.name}</span>
+                )}
               </a>
             ))}
           </div>

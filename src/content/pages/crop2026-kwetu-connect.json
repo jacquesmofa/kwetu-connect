@@ -3,7 +3,7 @@
     "button": "Back to CROP 2026"
   },
   "hero": {
-    "image": "https://readdy.ai/api/search-image?query=diverse%20indigenous%20community%20gathering%20warm%20golden%20lighting%20cultural%20celebration%20heritage%20sustainable%20development%20professional%20photography%20beautiful%20composition%20vibrant%20colors&width=1920&height=900&seq=kwetuhero1&orientation=landscape",
+    "image": "/media/photos/diverse-indigenous-community-gathering-warm-15d2.webp",
     "imageAlt": "KWETU CONNECT community",
     "label": "Co-Organizer",
     "title": "KWETU CONNECT ",
@@ -24,11 +24,11 @@
     "url": "https://kwetuconnect.org/",
     "link": "Visit Official Website",
     "text6": "Get in Touch",
-    "image": "https://readdy.ai/api/search-image?query=african%20indigenous%20community%20cultural%20gathering%20colorful%20traditional%20attire%20warm%20sunset%20lighting%20professional%20photography%20authentic%20celebration%20heritage%20preservation&width=800&height=500&seq=kwetuimg1&orientation=landscape",
+    "image": "/media/photos/african-indigenous-community-cultural-gather-2131.webp",
     "imageAlt": "KWETU CONNECT community engagement",
-    "image2": "https://readdy.ai/api/search-image?query=indigenous%20cultural%20workshop%20traditional%20crafts%20hands%20weaving%20basketry%20professional%20photography%20warm%20natural%20light%20authentic%20expression&width=400&height=300&seq=kwetuimg2&orientation=landscape",
+    "image2": "/media/photos/indigenous-cultural-workshop-traditional-cra-95c8.webp",
     "imageAlt2": "Cultural preservation workshop",
-    "image3": "https://readdy.ai/api/search-image?query=diverse%20community%20leaders%20meeting%20collaboration%20strategic%20planning%20professional%20setting%20warm%20lighting%20cultural%20diversity&width=400&height=300&seq=kwetuimg3&orientation=landscape",
+    "image3": "/media/photos/diverse-community-leaders-meeting-collaborat-aa81.webp",
     "imageAlt3": "Strategic partnerships"
   },
   "visionAndMission": {

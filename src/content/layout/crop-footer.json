@@ -1,13 +1,13 @@
 {
   "crop2026Brand": {
-    "image": "https://res.cloudinary.com/dzppzxpad/image/upload/q_auto/f_auto/v1780502472/Artboard_3_copy_2_2x_nxsxcz.png",
+    "image": "/media/photos/artboard-3-copy-2-2x-nxsxcz.webp",
     "imageAlt": "CROP Conference 2026 Logo",
     "label": "CROP CONFERENCE 2026",
     "text": "Cultural Resilience, One Planet",
     "text2": "Bridging cultural actors with global sustainability agendas, protecting Indigenous knowledge, and promoting community resilience."
   },
   "kwetuConnectBrand": {
-    "image": "https://res.cloudinary.com/dhjajm7ru/image/upload/w_200,q_auto,f_auto/v1780004656/Kwetu_connect_Logo_-_best_size_for_favicon_ilrvqn.jpg",
+    "image": "/media/photos/kwetu-connect-logo-best-size-for-favicon-ilrvqn.webp",
     "imageAlt": "KWETU CONNECT Logo",
     "label": "KWETU",
     "label2": "CONNECT",

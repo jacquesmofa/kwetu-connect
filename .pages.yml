@@ -2742,7 +2742,7 @@ content:
         fields:
           - name: "url"
             label: "Web address or picture"
-            type: "image"
+            type: "string"
           - name: "link"
             label: "Link"
             type: "string"
@@ -2755,7 +2755,7 @@ content:
         fields:
           - name: "embedUrl"
             label: "Embed url"
-            type: "image"
+            type: "text"
           - name: "title"
             label: "Title (under 65 characters)"
             type: "string"

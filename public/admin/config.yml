@@ -3700,7 +3700,7 @@ collections:
               - name: "url"
                 label: "Web address or picture"
                 required: false
-                widget: "image"
+                widget: "string"
               - name: "link"
                 label: "Link"
                 required: false
@@ -3717,7 +3717,7 @@ collections:
               - name: "embedUrl"
                 label: "Embed url"
                 required: false
-                widget: "image"
+                widget: "text"
               - name: "title"
                 label: "Title (under 65 characters)"
                 required: false

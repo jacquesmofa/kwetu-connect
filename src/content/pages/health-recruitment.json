@@ -138,7 +138,7 @@
     }
   ],
   "heroSection": {
-    "image": "https://readdy.ai/api/search-image?query=diverse%20healthcare%20professionals%20team%20doctors%20nurses%20caregivers%20standing%20together%20in%20modern%20hospital%20setting%20professional%20medical%20environment%20warm%20welcoming%20atmosphere%20representing%20health%20equity%20and%20community%20care%20simple%20clean%20background&width=1920&height=1080&seq=healthhero1&orientation=landscape",
+    "image": "/media/photos/diverse-healthcare-professionals-team-doctor-b6cb.webp",
     "imageAlt": "Healthcare Professionals",
     "label": "Join Our Healthcare Network",
     "title": "Build Your Healthcare Career",
@@ -155,7 +155,7 @@
     "label2": "Cultural Competency",
     "label3": "Professional Excellence",
     "label4": "Community Care",
-    "image": "https://readdy.ai/api/search-image?query=compassionate%20nurse%20caring%20for%20elderly%20patient%20in%20home%20care%20setting%20warm%20natural%20lighting%20professional%20healthcare%20environment%20representing%20quality%20community%20health%20services%20simple%20clean%20background&width=800&height=600&seq=healthcare2&orientation=landscape",
+    "image": "/media/photos/compassionate-nurse-caring-for-elderly-ab71.webp",
     "imageAlt": "Healthcare Professional",
     "text3": "500+",
     "text4": "Healthcare Professionals Placed"
@@ -176,11 +176,11 @@
     "link": "Apply Now"
   },
   "backgroundImageWithOverlay": {
-    "image": "https://readdy.ai/api/search-image?query=healthcare%20career%20journey%20professional%20development%20medical%20training%20diverse%20healthcare%20workers%20success%20pathway%20beautiful%20professional%20setting%20warm%20lighting%20simple%20clean%20background&width=1920&height=1080&seq=healthprocessbg&orientation=landscape",
+    "image": "/media/photos/healthcare-career-journey-professional-devel-ae2a.webp",
     "imageAlt": "Application Process Background",
     "heading": "Your Journey to Healthcare Excellence",
     "text": "Our streamlined recruitment process ensures you're supported every step of the way",
-    "image2": "https://readdy.ai/api/search-image?query=healthcare%20professionals%20celebrating%20success%20diverse%20team%20meaningful%20career%20transformation%20beautiful%20professional%20setting%20warm%20lighting%20simple%20clean%20background&width=1920&height=1080&seq=healthctabg&orientation=landscape",
+    "image2": "/media/photos/healthcare-professionals-celebrating-success-dca9.webp",
     "imageAlt2": "Healthcare CTA Background",
     "heading2": "Ready to Start Your Healthcare Journey?",
     "text2": "Join hundreds of healthcare professionals who've found meaningful careers through KWETU CONNECT",
@@ -206,17 +206,17 @@
   "imageGallerySection": {
     "heading": "Our Healthcare Community",
     "text": "See the diverse, passionate professionals making a difference every day",
-    "image": "https://readdy.ai/api/search-image?query=diverse%20team%20of%20nurses%20and%20doctors%20collaborating%20in%20modern%20hospital%20setting%20professional%20healthcare%20environment%20teamwork%20simple%20clean%20background&width=600&height=800&seq=gallery1&orientation=portrait",
+    "image": "/media/photos/diverse-team-of-nurses-and-2949.webp",
     "imageAlt": "Healthcare Team",
-    "image2": "https://readdy.ai/api/search-image?query=personal%20care%20assistant%20helping%20elderly%20person%20with%20daily%20activities%20warm%20home%20care%20setting%20compassionate%20care%20simple%20clean%20background&width=600&height=800&seq=gallery2&orientation=portrait",
+    "image2": "/media/photos/personal-care-assistant-helping-elderly-177d.webp",
     "imageAlt2": "Personal Care",
-    "image3": "https://readdy.ai/api/search-image?query=disability%20support%20worker%20engaging%20with%20client%20in%20community%20setting%20inclusive%20environment%20empowerment%20simple%20clean%20background&width=600&height=800&seq=gallery3&orientation=portrait",
+    "image3": "/media/photos/disability-support-worker-engaging-with-2366.webp",
     "imageAlt3": "Disability Support",
-    "image4": "https://readdy.ai/api/search-image?query=allied%20health%20professional%20physiotherapist%20working%20with%20patient%20in%20clinic%20modern%20healthcare%20facility%20professional%20setting%20simple%20clean%20background&width=600&height=800&seq=gallery4&orientation=portrait",
+    "image4": "/media/photos/allied-health-professional-physiotherapist-w-725d.webp",
     "imageAlt4": "Allied Health",
-    "image5": "https://readdy.ai/api/search-image?query=mental%20health%20counselor%20in%20supportive%20therapy%20session%20warm%20welcoming%20environment%20professional%20care%20simple%20clean%20background&width=600&height=800&seq=gallery5&orientation=portrait",
+    "image5": "/media/photos/mental-health-counselor-in-supportive-8e18.webp",
     "imageAlt5": "Mental Health Support",
-    "image6": "https://readdy.ai/api/search-image?query=healthcare%20professionals%20celebrating%20success%20diverse%20team%20multicultural%20environment%20positive%20workplace%20culture%20simple%20clean%20background&width=600&height=800&seq=gallery6&orientation=portrait",
+    "image6": "/media/photos/healthcare-professionals-celebrating-success-01d4.webp",
     "imageAlt6": "Team Success"
   }
 }

@@ -1,6 +1,6 @@
 {
   "heroSection": {
-    "image": "https://readdy.ai/api/search-image?query=abstract%20handshake%20partnership%20collaboration%20modern%20professional%20design%20connecting%20hands%20diverse%20business%20people%20simple%20background&width=1920&height=1080&seq=contacthero&orientation=landscape",
+    "image": "/media/photos/abstract-handshake-partnership-collaboration-e73c.webp",
     "imageAlt": "Contact & Partnership",
     "text": "LET'S BUILD SOMETHING",
     "text2": "TRANSFORMATIVE TOGETHER",
@@ -56,7 +56,7 @@
     "button": "Submit Inquiry"
   },
   "whyPartnerWithUs": {
-    "image": "https://readdy.ai/api/search-image?query=successful%20business%20partnership%20collaboration%20diverse%20professionals%20working%20together%20strategic%20alliance%20proven%20track%20record%20modern%20office%20setting%20professional%20environment%20bright%20natural%20lighting%20high%20quality%20photography&width=1200&height=800&seq=whypartnerbg&orientation=landscape",
+    "image": "/media/photos/successful-business-partnership-collaboratio-514b.webp",
     "imageAlt": "Why Partner Background",
     "heading": "Why Partner With Us",
     "label": "Proven track record of successful partnerships",
@@ -90,7 +90,7 @@
     "subheading2": "Connect With Us"
   },
   "backgroundImageWithOverlay": {
-    "image": "https://readdy.ai/api/search-image?query=newsletter%20subscription%20modern%20professional%20design%20people%20connecting%20digital%20communication%20email%20marketing%20beautiful%20workspace%20simple%20clean%20background&width=1920&height=1080&seq=newsletterbg&orientation=landscape",
+    "image": "/media/photos/newsletter-subscription-modern-professional-14b7.webp",
     "imageAlt": "Newsletter Background",
     "heading": "Stay Updated",
     "text": "Subscribe to our newsletter for the latest news, events, and opportunities",

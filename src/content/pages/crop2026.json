@@ -1,10 +1,10 @@
 {
   "heroImages": [
-    "https://readdy.ai/api/search-image?query=Sydney%20Showground%20The%20Dome%20exterior%20modern%20event%20venue%20Sydney%20Olympic%20Park%20NSW%202127%20architectural%20photography%20clear%20blue%20sky%20professional%20conference%20facility%20large%20dome%20structure%20impressive%20building&width=1920&height=1080&seq=crop2026hero1v2&orientation=landscape",
-    "https://readdy.ai/api/search-image?query=Sydney%20Olympic%20Park%20precinct%20aerial%20view%20green%20parklands%20modern%20stadium%20facilities%20Homebush%20Bay%20NSW%20Australia%20professional%20photography%20vibrant%20daytime%20clear%20sky%20urban%20landscape&width=1920&height=1080&seq=crop2026hero2v2&orientation=landscape",
-    "https://readdy.ai/api/search-image?query=Sydney%20Opera%20House%20and%20Harbour%20Bridge%20at%20golden%20hour%20iconic%20Australian%20landmarks%20vibrant%20blue%20sky%20stunning%20harbor%20view%20professional%20travel%20photography%20high%20quality%20cityscape&width=1920&height=1080&seq=crop2026hero3v2&orientation=landscape",
-    "https://readdy.ai/api/search-image?query=Indigenous%20cultural%20celebration%20traditional%20dancers%20colorful%20ceremonial%20attire%20vibrant%20cultural%20patterns%20community%20gathering%20rich%20cultural%20heritage%20diverse%20people%20celebrating%20authentic%20expression%20warm%20lighting%20professional%20photography&width=1920&height=1080&seq=crop2026hero4v2&orientation=landscape",
-    "https://readdy.ai/api/search-image?query=International%20conference%20attendees%20diverse%20group%20professionals%20networking%20Indigenous%20leaders%20policymakers%20discussion%20modern%20conference%20setting%20collaborative%20atmosphere%20cultural%20diversity%20professional%20business%20environment%20bright%20natural%20lighting&width=1920&height=1080&seq=crop2026hero5v2&orientation=landscape"
+    "/media/photos/sydney-showground-the-dome-exterior-2ac5.webp",
+    "/media/photos/sydney-olympic-park-precinct-aerial-45ff.webp",
+    "/media/photos/sydney-opera-house-and-harbour-5bd6.webp",
+    "/media/photos/indigenous-cultural-celebration-traditional-1ec8.webp",
+    "/media/photos/international-conference-attendees-diverse-g-3669.webp"
   ],
   "agenda": [
     {
@@ -396,13 +396,13 @@
   ],
   "hero": {
     "url": "https://www.thrivetours.ca/",
-    "image": "https://res.cloudinary.com/dzppzxpad/image/upload/q_auto/f_auto/v1780500929/Thrive_Tours_Logo_2026_mp3vsr.png",
+    "image": "/media/photos/thrive-tours-logo-2026-mp3vsr.webp",
     "imageAlt": "Thrive Tours Logo",
     "url2": "https://kwetuconnect.org/crop2026",
-    "image2": "https://res.cloudinary.com/dzppzxpad/image/upload/q_auto/f_auto/v1780502472/Artboard_3_copy_2_2x_nxsxcz.png",
+    "image2": "/media/photos/artboard-3-copy-2-2x-nxsxcz.webp",
     "imageAlt2": "CROP 2026 Conference Logo",
     "url3": "https://ldiinitiatives.org/",
-    "image3": "https://res.cloudinary.com/dzppzxpad/image/upload/q_auto/f_auto/v1781702619/Circular_LDII_bewv0j.png",
+    "image3": "/media/photos/circular-ldii-bewv0j.webp",
     "imageAlt3": "LDII Logo",
     "label": "Sydney, Australia",
     "title": "Cultural Resilience,",
@@ -439,7 +439,7 @@
     "link": "Explore All Pillars "
   },
   "countdownBannerWithFocusAreas": {
-    "image": "https://readdy.ai/api/search-image?query=Sydney%20Olympic%20Park%20aerial%20sunset%20golden%20hour%20dramatic%20sky%20vibrant%20colors%20beautiful%20landscape%20Australia%20professional%20photography%20wide%20angle%20panoramic%20view&width=1920&height=900&seq=cropbannerbg2026&orientation=landscape",
+    "image": "/media/photos/sydney-olympic-park-aerial-sunset-f907.webp",
     "imageAlt": "Sydney Showground precinct",
     "label": "Annual Signature Initiative",
     "label2": "CROP 2026 Conference",
@@ -477,11 +477,11 @@
     "url": "https://www.sydneyshowground.com.au",
     "link": "www.sydneyshowground.com.au",
     "text3": "Sydney Showground acknowledges the traditional custodians of the land and waters on which we meet. We pay our respects to Elders past and present.",
-    "image": "https://readdy.ai/api/search-image?query=Sydney%20Showground%20The%20Dome%20exterior%20large%20modern%20event%20venue%20Sydney%20Olympic%20Park%20NSW%20professional%20architectural%20photography%20clear%20blue%20sky%20impressive%20dome%20structure%20conference%20facility&width=800&height=500&seq=venue1showground&orientation=landscape",
+    "image": "/media/photos/sydney-showground-the-dome-exterior-72b2.webp",
     "imageAlt": "The Dome, Sydney Showground exterior",
-    "image2": "https://readdy.ai/api/search-image?query=Sydney%20Olympic%20Park%20precinct%20green%20parklands%20modern%20facilities%20Homebush%20Bay%20aerial%20view%20professional%20photography%20vibrant%20daytime%20clear%20sky&width=400&height=300&seq=venue2olympic&orientation=landscape",
+    "image2": "/media/photos/sydney-olympic-park-precinct-green-0b5b.webp",
     "imageAlt2": "Sydney Showground precinct",
-    "image3": "https://readdy.ai/api/search-image?query=Sydney%20Showground%20interior%20exhibition%20hall%20large%20conference%20setup%20professional%20event%20space%20modern%20architecture%20high%20ceiling%20warm%20lighting&width=400&height=300&seq=venue3interior&orientation=landscape",
+    "image3": "/media/photos/sydney-showground-interior-exhibition-hall-9ea3.webp",
     "imageAlt3": "Sydney Showground interior",
     "embedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.5!2d151.0694!3d-33.8469!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b12bae5e3c3c3c3%3A0x1234567890abcdef!2sSydney%20Showground%2C%201%20Showground%20Rd%2C%20Sydney%20Olympic%20Park%20NSW%202127!5e0!3m2!1sen!2sau!4v1234567890",
     "title": "The Dome, Sydney Showground - CROP 2026 Venue"
@@ -514,7 +514,7 @@
     "text4": "Contact Us for Custom Packages"
   },
   "bePartOfTheChange": {
-    "image": "https://readdy.ai/api/search-image?query=inspiring%20diverse%20people%20conference%20collaboration%20networking%20cultural%20resilience%20Sydney%20Australia%20professional%20setting%20warm%20golden%20lighting%20beautiful%20modern%20venue&width=1920&height=900&seq=cropctabg2026v2&orientation=landscape",
+    "image": "/media/photos/inspiring-diverse-people-conference-collabor-f0c6.webp",
     "imageAlt": "Be Part of the Change",
     "heading": "Be Part of the Change",
     "text": "Join us in Sydney for three transformative days of dialogue, collaboration, and action towards a culturally resilient and sustainable future.",
@@ -640,21 +640,21 @@
       "desc": "A pioneering organization dedicated to bridging cultural communities with sustainable development initiatives, redefining cultural understanding of care among Indigenous communities.",
       "link": "/crop2026/kwetu-connect",
       "website": "https://kwetuconnect.org/",
-      "logo": "https://res.cloudinary.com/dhjajm7ru/image/upload/v1780003947/Kwetu_connect_Logo_x6w26r.jpg"
+      "logo": "/media/photos/kwetu-connect-logo-x6w26r.webp"
     },
     {
       "name": "Thrive Tours",
       "desc": "Thrive Tours is a 100% Indigenous-owned and led experiential tourism and education company, headquartered at Batchewana First Nation in Bawaating (Sault Ste. Marie, Ontario, Canada). Haudenosaunee-led and working in respectful partnership with Anishinaabe Knowledge Carriers on whose territory it operates, Thrive Tours is among Canada’s most recognized Indigenous tourism companies, honoured for sustainability at the international, national, and provincial levels.",
       "link": "/crop2026/thrive-tours",
       "website": "https://www.thrivetours.ca/",
-      "logo": "https://res.cloudinary.com/dzppzxpad/image/upload/q_auto/f_auto/v1780500929/Thrive_Tours_Logo_2026_mp3vsr.png"
+      "logo": "/media/photos/thrive-tours-logo-2026-mp3vsr.webp"
     },
     {
       "name": "Livelihood Development International Initiatives (LDII)",
       "desc": "A global organization committed to empowering vulnerable communities through sustainable livelihood programs, cultural preservation, and resilience-building initiatives.",
       "link": "/crop2026/ldii",
       "website": "https://ldiinitiatives.org/",
-      "logo": "https://res.cloudinary.com/dzppzxpad/image/upload/q_auto/f_auto/v1781702619/Circular_LDII_bewv0j.png"
+      "logo": "/media/photos/circular-ldii-bewv0j.webp"
     }
   ],
   "items6": [

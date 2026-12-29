@@ -1,6 +1,6 @@
 {
   "hero": {
-    "image": "https://readdy.ai/api/search-image?query=Sydney%20Showground%20The%20Dome%20exterior%20modern%20event%20venue%20Sydney%20Olympic%20Park%20NSW%202127%20architectural%20photography%20clear%20blue%20sky%20professional%20conference%20facility%20large%20dome%20structure%20impressive%20building&width=1920&height=700&seq=cropvenuehero&orientation=landscape",
+    "image": "/media/photos/sydney-showground-the-dome-exterior-e37d.webp",
     "imageAlt": "Venue & Logistics",
     "label": "Conference Venue",
     "title": "Venue & Logistics",
@@ -17,11 +17,11 @@
     "text6": "Website",
     "url": "https://www.sydneyshowground.com.au",
     "link": "www.sydneyshowground.com.au",
-    "image": "https://readdy.ai/api/search-image?query=Sydney%20Showground%20The%20Dome%20exterior%20large%20modern%20event%20venue%20Sydney%20Olympic%20Park%20NSW%20professional%20architectural%20photography%20clear%20blue%20sky%20impressive%20dome%20structure%20conference%20facility&width=800&height=500&seq=venue1showground&orientation=landscape",
+    "image": "/media/photos/sydney-showground-the-dome-exterior-72b2.webp",
     "imageAlt": "The Dome, Sydney Showground exterior",
-    "image2": "https://readdy.ai/api/search-image?query=Sydney%20Olympic%20Park%20precinct%20green%20parklands%20modern%20facilities%20Homebush%20Bay%20aerial%20view%20professional%20photography%20vibrant%20daytime%20clear%20sky&width=400&height=300&seq=venue2olympic&orientation=landscape",
+    "image2": "/media/photos/sydney-olympic-park-precinct-green-0b5b.webp",
     "imageAlt2": "Sydney Showground precinct",
-    "image3": "https://readdy.ai/api/search-image?query=Sydney%20Showground%20interior%20exhibition%20hall%20large%20conference%20setup%20professional%20event%20space%20modern%20architecture%20high%20ceiling%20warm%20lighting&width=400&height=300&seq=venue3interior&orientation=landscape",
+    "image3": "/media/photos/sydney-showground-interior-exhibition-hall-9ea3.webp",
     "imageAlt3": "Sydney Showground interior"
   },
   "travelBenefits": {
@@ -42,16 +42,16 @@
     "heading": "Australia's Largest and Most Vibrant City",
     "text": "Sydney is Australia's largest and most vibrant city, known for its iconic Opera House, stunning harbor, and multicultural atmosphere. The city offers world-class dining, cultural attractions, and natural beauty that seamlessly blend urban sophistication with coastal charm.",
     "text2": "November is springtime in Sydney, with pleasant temperatures ranging from 18-25°C (64-77°F) and ideal conditions for exploring the city's beaches, parks, and cultural sites. The weather is perfect for outdoor activities and networking events.",
-    "image": "https://readdy.ai/api/search-image?query=Sydney%20Opera%20House%20iconic%20architecture%20waterfront%20UNESCO%20World%20Heritage%20professional%20photography%20clear%20sky%20beautiful%20lighting&width=400&height=300&seq=syd1&orientation=landscape",
+    "image": "/media/photos/sydney-opera-house-iconic-architecture-de60.webp",
     "imageAlt": "Sydney Opera House",
     "text3": "Sydney Opera House",
-    "image2": "https://readdy.ai/api/search-image?query=Sydney%20Harbour%20Bridge%20iconic%20landmark%20spectacular%20city%20views%20professional%20photography%20golden%20hour%20beautiful%20landscape&width=400&height=300&seq=syd2&orientation=landscape",
+    "image2": "/media/photos/sydney-harbour-bridge-iconic-landmark-75f2.webp",
     "imageAlt2": "Harbour Bridge",
     "text4": "Harbour Bridge",
-    "image3": "https://readdy.ai/api/search-image?query=Royal%20Botanic%20Gardens%20Sydney%20tranquil%20oasis%20lush%20greenery%20beautiful%20flowers%20professional%20photography%20peaceful%20setting&width=400&height=300&seq=syd3&orientation=landscape",
+    "image3": "/media/photos/royal-botanic-gardens-sydney-tranquil-7ba7.webp",
     "imageAlt3": "Botanic Gardens",
     "text5": "Botanic Gardens",
-    "image4": "https://readdy.ai/api/search-image?query=Sydney%20harbour%20waterfront%20sunset%20beautiful%20skyline%20cruise%20boats%20professional%20photography%20vibrant%20colors&width=400&height=300&seq=syd4&orientation=landscape",
+    "image4": "/media/photos/sydney-harbour-waterfront-sunset-beautiful-b265.webp",
     "imageAlt4": "Sydney Harbour",
     "text6": "Harbour Cruise"
   },
