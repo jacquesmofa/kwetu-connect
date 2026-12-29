@@ -12,7 +12,7 @@ async function get(url, kind) {
     try {
       const r = await fetch(url, { headers: { Accept: kind === 'video' ? '*/*' : 'image/*,*/*;q=0.8' }, signal: AbortSignal.timeout(120000) });
       const type = r.headers.get('content-type') || '';
-      if (r.ok && (kind === 'video' || /image|octet/.test(type))) return Buffer.from(await r.arrayBuffer());
+      if (r.ok && (kind !== 'base' || /image|octet/.test(type))) return Buffer.from(await r.arrayBuffer());
       err = `${r.status} ${type} ${r.headers.get('x-cld-error') || ''}`;
       if ([400, 401, 403, 404].includes(r.status)) break;
     } catch (e) { err = String(e.message || e); }
@@ -25,7 +25,10 @@ async function one({ url, out, kind }) {
   mkdirSync(dirname(file), { recursive: true });
   try {
     const buf = await get(url, kind);
-    if (kind === 'video') {
+    if (kind === 'raw') {
+      writeFileSync(file, buf);
+      report[out] = { ok: true, bytes: buf.length };
+    } else if (kind === 'video') {
       const t = 'tmp-' + out.replace(/\W/g, '') + '.bin';
       writeFileSync(t, buf);
       execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', t, '-vf', "scale='if(gt(iw,ih),min(1280,iw),-2)':'if(gt(iw,ih),-2,min(1280,ih))',scale=trunc(iw/2)*2:trunc(ih/2)*2", '-c:v', 'libx264', '-crf', '27', '-preset', 'slow', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', file]);
