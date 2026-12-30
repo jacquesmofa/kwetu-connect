@@ -805,41 +805,6 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* Partners Section */}
-      <section className="py-16 sm:py-20 lg:py-24 bg-gray-50">
-        <div className="container-custom">
-          <div className="text-center mb-12 lg:mb-16">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-primary mb-4 font-['Playfair_Display']">{copy.partnersSection.heading}</h2>
-            <div className="w-24 h-1 bg-accent mx-auto mb-6"></div>
-            <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">{copy.partnersSection.text}</p>
-          </div>
-
-          {/* A partner's own logo shows when one is added in the editor; until then, its name. */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 sm:gap-8">
-            {copy.partners.map((partner, index) => (
-              <a
-                key={index}
-                href={partner.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group bg-white p-6 rounded-xl shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 flex items-center justify-center cursor-pointer"
-              >
-                {partner.logo ? (
-                  <img
-                    src={partner.logo}
-                    alt={partner.name}
-                    className="w-full h-24 object-contain group-hover:scale-110 transition-all duration-300"
-                    title={partner.name}
-                  />
-                ) : (
-                  <span className="flex min-h-24 items-center text-center text-base font-semibold leading-snug text-primary">{partner.name}</span>
-                )}
-              </a>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Pre-Footer CTA */}
       <section className="py-16 sm:py-20 lg:py-24 bg-primary relative overflow-hidden">
         {/* Background Image with Overlay */}

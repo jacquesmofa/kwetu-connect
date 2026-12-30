@@ -46,33 +46,6 @@ export default function Crop2026() {
 
   const sponsorshipTiers = copy.sponsorshipTiers;
 
-  /*
-   * ============================================================
-   * PARTNER LOGOS — HOW TO UPDATE WHEN YOU GET REAL LOGOS
-   * ============================================================
-   *
-   * The partner logos below currently use auto-generated search images.
-   * When you receive real partner logo files, upload them to Cloudinary
-   * and replace each entry with a direct logo URL.
-   *
-   * STEP 1: Upload the logo image to Cloudinary (drag & drop).
-   * STEP 2: Copy the URL from Cloudinary.
-   * STEP 3: Replace the entry below with a 'logo' property.
-   *
-   * Example change:
-   *   BEFORE: { name: 'UN Women', url: 'https://www.unwomen.org/', seq: 'unwomen' }
-   *   AFTER:  { name: 'UN Women', url: 'https://www.unwomen.org/', logo: 'https://res.cloudinary.com/.../unwomen-logo.png', seq: 'unwomen' }
-   *
-   * STEP 4: In the rendering grid below, change the <img> src from:
-   *     src={`https://readdy.ai/api/search-image?query=...`}
-   *   To:
-   *     src={partner.logo}
-   *
-   * Keep the same width/height for consistent layout.
-   * ============================================================
-   */
-  const partners = copy.partners;
-
   const trackColors: Record<string, string> = {
     Cultural: 'border-orange-500 bg-orange-50',
     Health: 'border-teal-500 bg-teal-50',
@@ -426,23 +399,6 @@ export default function Crop2026() {
               <span className="text-sm md:text-base font-medium">
                 <span className="text-[#D4AF37] font-semibold">{copy.asFeaturedIn.label}</span>{copy.asFeaturedIn.label2}</span>
             </div>
-          </div>
-
-          {/* Collaborative Partners */}
-          <div className="text-center mb-10">
-            <h3 className="text-2xl font-bold text-[#0A2540] mb-3" style={{ fontFamily: "'Playfair Display', serif" }}>{copy.collaborativePartners.subheading}</h3>
-            <p className="text-base text-gray-600 max-w-3xl mx-auto">{copy.collaborativePartners.text}</p>
-          </div>
-
-          {/* Names only: show a logo here once the partner has sent its own file. */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 mb-8">
-            {partners.map(({ name, url, seq }) => (
-              <a key={seq} href={url} target="_blank" rel="noopener noreferrer"
-                className="group bg-white rounded-xl p-4 border border-gray-200 hover:border-[#D4AF37] hover:shadow-xl transition-all duration-300 flex items-center justify-center cursor-pointer hover:-translate-y-2"
-                title={name}>
-                <span className="text-center text-sm font-semibold leading-snug text-[#0A2540]">{name}</span>
-              </a>
-            ))}
           </div>
 
           <div className="text-center">

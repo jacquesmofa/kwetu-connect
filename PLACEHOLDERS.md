@@ -23,4 +23,4 @@
 - Gallery album name: "Multicultural Mass 2022" comes from the photo file names (GPP2022 - Multicultural Mass). What does GPP stand for, and where was it held?
 - CROP page for LDII writes the name as "Livelihood Development International Initiatives"; LDII's own site says "LD International Initiatives". Which is right?
 - CROP 2026 (6 to 8 Nov 2026) is over: the pages still speak about it in the future ("Join 800+ leaders", "Register"). They need real outcomes and photos from the client before they can be rewritten.
-- (29 Dec 2026) Home page and CROP 2026 partners: the logos were computer-generated imitations (United Nations, WHO, UNICEF, Australian Government, NSW Health…). They are removed; the names show as text. ❓ Confirm in writing which organizations really are partners, remove the others, and send the official logo files with permission.
+- (30 Dec 2026) Removed on the owner's instruction: the invented partner lists (home page: 20 names; CROP 2026: 30 names, UN agencies, World Bank…). Co-organizers stay. Add real partners once confirmed in writing, with their own logo file.

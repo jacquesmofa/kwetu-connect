@@ -866,37 +866,6 @@ collections:
                 label: "Heading"
                 required: false
                 widget: "string"
-          - name: "partnersSection"
-            label: "Partners section"
-            required: false
-            widget: "object"
-            fields:
-              - name: "heading"
-                label: "Heading"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-          - name: "partners"
-            label: "Partners"
-            required: false
-            widget: "list"
-            summary: "{{fields.name}}"
-            fields:
-              - name: "name"
-                label: "Name"
-                required: false
-                widget: "string"
-              - name: "url"
-                label: "Web address or picture"
-                required: false
-                widget: "string"
-              - name: "logo"
-                label: "Logo"
-                required: false
-                widget: "image"
       - name: "page-about"
         label: "About page"
         file: "src/content/pages/about.json"
@@ -2562,24 +2531,6 @@ collections:
                   label: "Item"
                   required: false
                   widget: "string"
-          - name: "partners"
-            label: "Partners"
-            required: false
-            widget: "list"
-            summary: "{{fields.name}}"
-            fields:
-              - name: "name"
-                label: "Name"
-                required: false
-                widget: "string"
-              - name: "url"
-                label: "Web address or picture"
-                required: false
-                widget: "string"
-              - name: "seq"
-                label: "Seq"
-                required: false
-                widget: "string"
           - name: "hero"
             label: "Hero"
             required: false
@@ -2834,14 +2785,6 @@ collections:
             required: false
             widget: "object"
             fields:
-              - name: "subheading"
-                label: "Subheading"
-                required: false
-                widget: "string"
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
               - name: "text2"
                 label: "Text2"
                 required: false
